@@ -9,8 +9,8 @@ Transcript cache coverage across the indexed channel.
 ## Transcript Status Breakdown
 
 - `fetched`: 44
-- `missing`: 22
-- `error`: 18
+- `error`: 24
+- `missing`: 16
 
 ## Series With The Most Remaining Uncached Videos
 

@@ -1,6 +1,6 @@
 # Knowledge Graph Report
 
-Generated: `2026-11-04T20:37:01+00:00`
+Generated: `2026-11-06T20:34:05+00:00`
 
 ## Corpus
 
