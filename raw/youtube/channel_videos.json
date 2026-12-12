@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:42:35+00:00",
+  "generated_at": "2026-12-12T17:24:25+00:00",
   "channel_title": "Hung-yi Lee - Videos",
   "channel_url": "https://www.youtube.com/channel/UC2ggjtuuWvxrHHHiaDH1dlQ/videos",
   "video_count": 482,
@@ -48,9 +48,9 @@
     {
       "playlist_position": 5,
       "video_id": "Ll-wk8x3G_g",
-      "title": "如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding",
+      "title": "How to Teach Transformers Token Order: From Absolute and Relative to RoPE and No Positional Embed...",
       "url": "https://www.youtube.com/watch?v=Ll-wk8x3G_g",
-      "series": "Standalone Talks",
+      "series": "How to Teach Transformers Token Order",
       "topics": [
         "llm-and-transformers"
       ]

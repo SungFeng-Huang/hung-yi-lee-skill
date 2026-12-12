@@ -6,7 +6,7 @@ Representative videos:
 
 - [AI 能自我修正嗎？從 decoding、workflow 到 reasoning 的技術發展整理](https://www.youtube.com/watch?v=m3i2mk5hs8U) | [transcript](../../raw/youtube/transcripts/m3i2mk5hs8U.md)
 - [Harness Engineering: Sometimes Language Models Aren't Unintelligent, They Just Lack Proper Human ...](https://www.youtube.com/watch?v=R6fZR_9kmIw) | [transcript](../../raw/youtube/transcripts/R6fZR_9kmIw.md)
-- [如何讓 Transformer 知道輸入 Token 的順序？Absolute、Relative、RoPE、到沒有 Positional Embedding](https://www.youtube.com/watch?v=Ll-wk8x3G_g) | [transcript](../../raw/youtube/transcripts/Ll-wk8x3G_g.md)
+- [How to Teach Transformers Token Order: From Absolute and Relative to RoPE and No Positional Embed...](https://www.youtube.com/watch?v=Ll-wk8x3G_g) | [transcript](../../raw/youtube/transcripts/Ll-wk8x3G_g.md)
 - [加快語言模型生成速度 (2/2)：KV Cache](https://www.youtube.com/watch?v=fDQaadKysSA) | [transcript](../../raw/youtube/transcripts/fDQaadKysSA.md)
 - [加快語言模型生成速度 (1/2)：Flash Attention](https://www.youtube.com/watch?v=vXb2QYOUzl4) | [transcript](../../raw/youtube/transcripts/vXb2QYOUzl4.md)
 - [【生成式人工智慧與機器學習導論2025】第 10 講：語音語言模型發展史 (本課程前段內容為歷史回顧，2025 年的技術從 1:42:00 開始)](https://www.youtube.com/watch?v=CbIPjrOj2Tc) | [transcript](../../raw/youtube/transcripts/CbIPjrOj2Tc.md)
