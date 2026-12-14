@@ -2539,3 +2539,8 @@
 - topic_pages: `8`
 - series_pages: `207`
 - cached_transcripts: `44`
+## [2026-12-14 08:20:22] ingest | channel metadata sync
+
+- channel_url: `https://www.youtube.com/channel/UC2ggjtuuWvxrHHHiaDH1dlQ/videos`
+- video_count: `482`
+- output: `raw/youtube/channel_videos.json`
